@@ -1,15 +1,23 @@
 ### Teacher
 Basic information -> to be used for report header generation
+
 cRUd teacher
+
 Initially only one teacher will be used so no new ones could be created, nor deleted
 
 ### Courses
 Basic info - Summary, subjects, syllabus
+
 CRUD Courses
+
 Generate classes - Automatic (per semester) or manual
+
 Add Extra classes if necessary
+
 Enroll students
+
 How will grading be done
+
 Reports - List of students enrolled
 
 ### Classes
