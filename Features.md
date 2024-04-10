@@ -22,14 +22,18 @@ Reports - List of students enrolled
 
 ### Classes
 Info -> date, type, subject, personal notes/observation, professor attendance
+
 CRUD classes
+
 ...
 
 ### Students
 info -> name, enrollment id, observation
+
 CRUD Students
 
 ### Grades
 list of methods of grading: Exams, Seminars, Papers/Essays
+
 each one has: a grade, extra points, observations
 
